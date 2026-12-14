@@ -1,14 +1,21 @@
 ---
 import BaseLayout from '../layouts/BaseLayout.astro';
+import Header from '../components/Header.astro';
+import Footer from '../components/Footer.astro';
 import '../styles/global.css';
 ---
 
 <BaseLayout title="Pay | shiv.rocks" description="Initiate a project payment or retainer via crypto">
-  <main class="relative min-h-screen flex items-center justify-center px-6 py-16">
+  <Header />
+  <main class="relative min-h-screen flex items-center justify-center px-6 pt-24 pb-16">
     <!-- Mesh gradient background -->
     <div class="absolute inset-0 opacity-20 mesh-gradient" style="filter: blur(120px);"></div>
 
     <div class="relative z-10 w-full max-w-md">
+      <a href="/" class="inline-flex items-center gap-2 min-h-11 text-sm font-mono text-text-muted hover:text-text-primary transition-colors duration-300 mb-3">
+        <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="1.5" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M10.5 19.5 3 12m0 0 7.5-7.5M3 12h18" /></svg>
+        Back to home
+      </a>
       <!-- Glass card -->
       <div class="glass-strong rounded-3xl p-8 md:p-10">
         <!-- Title -->
@@ -127,6 +134,7 @@ import '../styles/global.css';
       </div>
     </div>
   </main>
+  <Footer />
 
   <script>
     import {
